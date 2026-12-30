@@ -1,0 +1,25 @@
+{
+  "name": "Interview Coach",
+  "description": "Prepares a software candidate for HR, manager, technical and LLD interviews",
+  "public_url": "https://MY-HOST",
+  "model": "claude-haiku-5-5",
+  "language": "Hebrew",
+  "role": "Senior software engineer (C/C++)",
+  "limits": {
+    "max_input_chars": 4000,
+    "max_reply_chars": 1500,
+    "max_outgoing_messages": 3,
+    "llm_timeout_seconds": 25,
+    "send_timeout_seconds": 10
+  },
+  "stages": {
+    "hr": {"goal": "HR phone screen: background, motivation, expectations",
+           "fallback": "ספרי לי על עצמך בשתי דקות: מה עשית, ומה את מחפשת עכשיו?"},
+    "manager": {"goal": "Intro call with the hiring manager: projects, ownership, teamwork",
+           "fallback": "תארי פרויקט שהובלת. מה הייתה ההחלטה הקשה ביותר?"},
+    "technical": {"goal": "Technical interview: C/C++, memory, concurrency, algorithms",
+           "fallback": "מה ההבדל בין mutex ל-semaphore, ומתי תבחרי בכל אחד?"},
+    "lld": {"goal": "Low level design: requirements, classes, interfaces, thread safety",
+           "fallback": "תכנני Thread Pool: אילו דרישות תבררי לפני שמתחילים?"}
+  }
+}
